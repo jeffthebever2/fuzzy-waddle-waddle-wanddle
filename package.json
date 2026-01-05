@@ -1,0 +1,36 @@
+{
+  "name": "snow-day-dashboard",
+  "version": "1.0.0",
+  "description": "Intelligent school closure prediction system with real-time weather data",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve",
+    "deploy": "echo 'Push to GitHub to auto-deploy via Actions'",
+    "worker:deploy": "cd extras && wrangler publish"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/snow-day-dashboard.git"
+  },
+  "keywords": [
+    "snow-day",
+    "weather",
+    "school-closure",
+    "prediction",
+    "dashboard"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/snow-day-dashboard/issues"
+  },
+  "homepage": "https://github.com/yourusername/snow-day-dashboard#readme",
+  "devDependencies": {
+    "serve": "^14.2.1",
+    "wrangler": "^3.22.0"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
